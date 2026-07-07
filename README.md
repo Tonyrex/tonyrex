@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=J+Antony+Johnres;Customer+Support+Engineer;5%2B+Years+%7C+95%25%2B+CSAT+%7C+Chennai+%F0%9F%87%AE%F0%9F%87%B3" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=J+Antony+Johnres;Customer+Support+Engineer;5%2B5+Years+%7C+95%25%2B+CSAT+%7C+Chennai+%F0%9F%87%AE%F0%9F%87%B3" alt="Typing SVG" />
 </div>
 
 <div align="center">
@@ -37,7 +37,7 @@
 - 🌐 Practical knowledge of **IP, DNS, DHCP, VPN** — resolving endpoint issues independently
 - 👨‍🏫 Designed onboarding training programs that **cut new-hire ramp time by 20%**
 - 📊 Handle **50+ daily tickets** with strong SLA compliance and first-call resolution focus
-- 💬 Multilingual support — fluent in **English, Hindi & Tamil**
+- 💬 Multilingual support — fluent in **English, Hindi, Tamil & Malayalam**
 - 📬 Reach me at **jjohnres@gmail.com** · I respond as soon as possible!
 - 📄 Check my [**Portfolio**](https://j-antony-johnres.vercel.app/) for more details
 
